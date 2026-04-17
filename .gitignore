@@ -1,0 +1,5 @@
+.spotify_token_cache.json
+.spotify_token_cache.json
+local_config.json
+LOCAL_NOTES.md
+__pycache__/
